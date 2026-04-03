@@ -13,17 +13,17 @@
 
 ## 🤷‍♂️ About Me
 
--> SAP CPI Integration Developer with **2+ years of hands-on experience**
+-> SAP CPI Integration Developer with 2+ years of hands-on experience
 <P> </P>
--> Migrated **18+ integrations from MuleSoft to SAP CPI** (↓30% effort)
+-> Migrated 18+ integrations from MuleSoft to SAP CPI (↓30% effort)
 <P> </P>
--> Built **15+ end-to-end iFlows** (↑30% performance)
+-> Built 15+ end-to-end iFlows (↑30% performance)
 <P> </P>
--> Reduced issue resolution time by **40%** using optimized error handling & logging
+-> Reduced issue resolution time by 40% using optimized error handling & logging
 <P> </P>
--> Strong expertise in **CPI, API Management, Groovy & secure integrations**
+-> Strong expertise in CPI, API Management, Groovy & secure integrations
 <P> </P>
--> Passionate about building **scalable, reusable, production-ready integration solutions**
+-> Passionate about building scalable, reusable, production-ready integration solutions
 
 ## ✌️ What I Do
 
